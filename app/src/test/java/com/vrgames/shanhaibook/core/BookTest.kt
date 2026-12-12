@@ -34,7 +34,7 @@ class BookTest {
     fun theBirdWaitsForTheTide() {
         val b = Book.shanhai()
         b.goTo(1)
-        assertTrue(b.move("bird", 1.0)!!.contains("潮水"))
+        assertTrue(b.move("bird", 1.0)!!.contains("Lower the tide"))
         assertEquals(0.0, b.state["bird"], 0.0)
     }
 
@@ -53,7 +53,7 @@ class BookTest {
         val b = Book.shanhai()
         b.goTo(4)
         b.move("crow", 2.0)
-        assertTrue(b.move("go", 1.0)!!.contains("第七只"))
+        assertTrue(b.move("go", 1.0)!!.contains("crow 7"))
         b.move("crow", 16.0)
         assertEquals(6, b.state.step("crow"))
         assertNull(b.move("go", 1.0))
@@ -63,9 +63,9 @@ class BookTest {
     fun dayAndNightDecideWhoGoesHome() {
         val b = Book.shanhai()
         b.goTo(5)
-        assertTrue(b.move("cave", 1.0)!!.contains("黑夜"))
+        assertTrue(b.move("cave", 1.0)!!.contains("dark"))
         b.move("eyes", 1.0)
-        assertTrue(b.move("nest", 1.0)!!.contains("白天"))
+        assertTrue(b.move("nest", 1.0)!!.contains("by day"))
         assertNull(b.move("cave", 1.0))
     }
 
@@ -73,9 +73,9 @@ class BookTest {
     fun theSongKeepsItsOrder() {
         val b = Book.shanhai()
         b.goTo(6)
-        assertTrue(b.move("bell", 1.0)!!.contains("鼓"))
+        assertTrue(b.move("bell", 1.0)!!.contains("Drum"))
         assertNull(b.move("drum", 1.0))
-        assertTrue(b.move("drum", 0.0)!!.contains("奏过"))
+        assertTrue(b.move("drum", 0.0)!!.contains("Already played"))
     }
 
     @Test
@@ -108,7 +108,7 @@ class GuidanceTest {
             val c = page.creature ?: continue
             val text = Pages.VOICE[c.id]
             org.junit.Assert.assertNotNull(c.id, text)
-            org.junit.Assert.assertTrue("${c.id} ${text!!.length}", text.length in 60..110)
+            org.junit.Assert.assertTrue("${c.id} ${text!!.length}", text.trim().split(Regex("\\s+")).size in 18..45)
         }
     }
 

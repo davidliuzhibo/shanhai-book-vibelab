@@ -107,12 +107,12 @@ object Game {
         val said = book.page.say(book.state, m)
         when {
             book.seals.size > sealsBefore -> {
-                say(said ?: "找到一枚红印章！（${book.seals.size}/7）")
+                say(said ?: "Red seal found! (${book.seals.size}/7)")
                 sound?.play(Sfx.SEAL)
             }
             book.state.done && !wasDone -> {
                 val c = book.page.creature
-                say(if (c != null) "${c.name}回到画里了！听听它的来历。" else "这一页完成了！")
+                say(if (c != null) "${c.name} is home! Listen to the tale." else "Page complete!")
                 sound?.play(if (c != null) Sfx.CREATURE else Sfx.DONE)
                 doneVersion++
                 scrollDismissed = false
@@ -197,7 +197,7 @@ object Game {
     /** Puts every mechanism of this page back as it started. */
     fun restartPage() {
         synchronized(lock) { book.state.reset() }
-        say("这一页从头再来。")
+        say("Page restarted.")
         version++
         jumpVersion++
     }
@@ -219,8 +219,8 @@ object Game {
     fun hint() {
         val p = book.page
         val s = book.state
-        val text = p.hint(s) ?: p.check(s) ?: "这一页已经完成了，翻到下一页吧。"
-        say("提示：$text")
+        val text = p.hint(s) ?: p.check(s) ?: "Page complete. Turn the page."
+        say("Hint · ${text}")
         hintAt = p.mechanisms.firstOrNull { m -> text.contains(m.label) } ?.id ?: p.mechanisms.firstOrNull()?.id
         hintVersion++
     }

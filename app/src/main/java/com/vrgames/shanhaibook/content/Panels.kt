@@ -62,7 +62,7 @@ val WindowBg = Color(0xF2151A22)
 fun PhysicalLengthConverter.m(meters: Float): Dp = lengthToDp(meters, LengthUnit.Meters)
 
 @Composable
-fun PhysicalLengthConverter.sz(meters: Float) = m(meters).value.sp
+fun PhysicalLengthConverter.sz(meters: Float) = (m(meters).value * 0.91f).sp
 
 @Composable
 private fun PanelBox(c: PhysicalLengthConverter, width: Float, content: @Composable () -> Unit) {
@@ -132,7 +132,7 @@ private fun SealButton(c: PhysicalLengthConverter, playing: Boolean, onClick: ()
             .background(Brush.linearGradient(listOf(Color(0xFFD23A2A), Color(0xFF8E1D14))))
             .border(c.m(0.002f), Color(0xFF5E1009), shape).clickable { onClick() },
         contentAlignment = Alignment.Center,
-    ) { Text(if (playing) "停" else "听", fontSize = c.sz(0.032f), color = Color(0xFFFFE9D6)) }
+    ) { Text(if (playing) "Stop" else "Listen", fontSize = c.sz(0.032f), color = Color(0xFFFFE9D6)) }
 }
 
 /** Once a creature is back: its name, source and story on a scroll, with the seal that reads it. */
@@ -149,7 +149,7 @@ fun ScrollPanel(c: PhysicalLengthConverter) {
             }
         }
         Text(com.vrgames.shanhaibook.core.Pages.VOICE[cr.id] ?: "", fontSize = c.sz(0.0165f), color = Ink)
-        Pill(c, "收起卷轴", InkSoft) { Game.scrollDismissed = true }
+        Pill(c, "Roll up", InkSoft) { Game.scrollDismissed = true }
     }
 }
 
@@ -157,10 +157,10 @@ fun ScrollPanel(c: PhysicalLengthConverter) {
 @Composable
 fun TitlePanel(c: PhysicalLengthConverter) {
     Paper(c, 0.52f, 0.25f) {
-        Text("纸上山海", fontSize = c.sz(0.036f), color = SealRed)
-        Text("小画师墨生的立体书《山海图》被一滴墨弄乱了，书里的异兽都走散了。拉纸条、转纸轮、掀纸片，帮它们一页页回到画里。", fontSize = c.sz(0.017f), color = LabelInk)
-        Text("怎么玩：看着书上的纸机关，用手指捏住它：红纸条往自己这边拉，纸轮往旁边拉着转，纸片捏一下就掀开。每一页还藏着一枚红印章。", fontSize = c.sz(0.015f), color = LabelInk)
-        CallToAction(c, "打开书 →") { Game.showTitle = false }
+        Text("Shanhai Pop-Up Tales", fontSize = c.sz(0.036f), color = SealRed)
+        Text("A drop of ink has scattered the creatures in young Mo’s pop-up atlas. Pull tabs, turn wheels and lift flaps to bring them home.", fontSize = c.sz(0.017f), color = LabelInk)
+        Text("Pinch a red tab and pull toward you. Drag a wheel sideways. Tap a flap to lift it. Each page hides a red seal.", fontSize = c.sz(0.015f), color = LabelInk)
+        CallToAction(c, "Open book →") { Game.showTitle = false }
     }
 }
 
@@ -175,8 +175,8 @@ fun PagePanel(c: PhysicalLengthConverter) {
         Text(b.page.task, fontSize = c.sz(0.015f), color = Ink)
         Game.note?.let { Text(it, fontSize = c.sz(0.016f), color = Ink) }
         Row(horizontalArrangement = Arrangement.spacedBy(c.m(0.008f)), verticalAlignment = Alignment.CenterVertically) {
-            if (missing != null) Pill(c, "给点提示", SealRed) { Game.hint() }
-            Text("红印章 ${b.seals.size}/7　异兽 ${b.creaturesBack.size}/6", fontSize = c.sz(0.014f), color = InkSoft)
+            if (missing != null) Pill(c, "Hint", SealRed) { Game.hint() }
+            Text("Seals ${b.seals.size}/7 · Beasts ${b.creaturesBack.size}/6", fontSize = c.sz(0.014f), color = InkSoft)
         }
     }
 }
@@ -189,10 +189,10 @@ fun NextPanel(c: PhysicalLengthConverter) {
     if (!b.state.done) return
     Column(verticalArrangement = Arrangement.spacedBy(c.m(0.006f)), horizontalAlignment = Alignment.CenterHorizontally) {
         if (b.last) {
-            Text("全书读完！异兽 ${b.creaturesBack.size}/6，红印章 ${b.seals.size}/7", fontSize = c.sz(0.018f), color = Brass, modifier = Modifier.clip(RoundedCornerShape(c.m(0.01f))).background(PanelBg).padding(c.m(0.008f)))
-            CallToAction(c, "从头再读一遍") { Game.readAgain() }
+            Text("The end · Beasts ${b.creaturesBack.size}/6 · Seals ${b.seals.size}/7", fontSize = c.sz(0.018f), color = Brass, modifier = Modifier.clip(RoundedCornerShape(c.m(0.01f))).background(PanelBg).padding(c.m(0.008f)))
+            CallToAction(c, "Read again") { Game.readAgain() }
         } else {
-            CallToAction(c, "翻到下一页 →") { Game.turn() }
+            CallToAction(c, "Next page →") { Game.turn() }
         }
     }
 }
@@ -202,19 +202,19 @@ fun NextPanel(c: PhysicalLengthConverter) {
 fun MenuPanel(c: PhysicalLengthConverter, toggle: (String) -> Unit, faceMe: () -> Unit, quit: () -> Unit, version: String) {
     @Suppress("UNUSED_VARIABLE") val v = Game.version
     if (!Game.menuOpen) {
-        Pill(c, "菜单", Brass) { Game.menuOpen = true }
+        Pill(c, "Menu", Brass) { Game.menuOpen = true }
         return
     }
     PanelBox(c, 0.26f) {
-        Pill(c, if (Game.window == ATLAS_ID) "收起异兽图录" else "异兽图录", Brass) { toggle(ATLAS_ID) }
-        Pill(c, if (Game.window == MARKS_ID) "收起书签" else "书签（目录、设置）") { toggle(MARKS_ID) }
-        Pill(c, "给点提示", Jade) { Game.menuOpen = false; Game.hint() }
-        Pill(c, "这一页从头再来") { Game.menuOpen = false; Game.restartPage() }
-        Pill(c, "把书摆到我正前方") { faceMe() }
-        Pill(c, if (Game.musicOn) "音乐：开" else "音乐：关") { Game.toggleMusic() }
-        Pill(c, "退出") { quit() }
-        Text("进度自动保存。版本 $version", fontSize = c.sz(0.012f), color = Dim)
-        Pill(c, "收起菜单") { Game.menuOpen = false }
+        Pill(c, if (Game.window == ATLAS_ID) "Close guide" else "Beast guide", Brass) { toggle(ATLAS_ID) }
+        Pill(c, if (Game.window == MARKS_ID) "Close bookmark" else "Pages & settings") { toggle(MARKS_ID) }
+        Pill(c, "Hint", Jade) { Game.menuOpen = false; Game.hint() }
+        Pill(c, "Restart page") { Game.menuOpen = false; Game.restartPage() }
+        Pill(c, "Recenter book") { faceMe() }
+        Pill(c, if (Game.musicOn) "Music on" else "Music off") { Game.toggleMusic() }
+        Pill(c, "Exit") { quit() }
+        Text("Autosaved · v${version}", fontSize = c.sz(0.012f), color = Dim)
+        Pill(c, "Close menu") { Game.menuOpen = false }
     }
 }
 
@@ -232,6 +232,6 @@ fun WindowHeader(id: String, title: String, size: TextUnit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Text(title, fontSize = size, color = Brass)
         Spacer(Modifier.weight(1f))
-        Button(onClick = { Game.closeWindow(id) }) { Text("关闭", fontSize = 22.sp) }
+        Button(onClick = { Game.closeWindow(id) }) { Text("Close", fontSize = 22.sp) }
     }
 }

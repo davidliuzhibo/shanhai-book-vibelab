@@ -10,56 +10,56 @@ import com.vrgames.shanhaibook.core.Mechanism.Wheel
  */
 object Pages {
     val jingwei = Creature(
-        "jingwei", "精卫", "《山海经·北山经》",
-        "有鸟焉，其状如乌，文首，白喙，赤足，名曰精卫，其鸣自詨。是炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
-        "发鸠山上有一种鸟，样子像乌鸦，头上有花纹，白嘴红脚，叫声就像在喊自己的名字“精卫”。传说她是炎帝的小女儿女娃，在东海游玩时没能回来，化作精卫鸟，天天衔来西山的树枝和石子，想把东海填平。",
-        "成语“精卫填海”就出自这里，用来比喻意志坚定、不怕艰难。",
+        "jingwei", "Jingwei", "Northern Mountains",
+        "A crowlike bird, red of foot, white of beak, calls her own name. Once the Flame Emperor’s daughter, she bears twigs and stones to fill the Eastern Sea.",
+        "Nüwa, the emperor’s youngest daughter, never returned from the sea. As Jingwei, a little bird with a patterned head, she makes the flight from the western hills each day.",
+        "Jingwei filling the sea is a Chinese expression for unshakable resolve.",
     )
     val fox = Creature(
-        "fox", "九尾狐", "《山海经·南山经》",
-        "又东三百里，曰青丘之山，其阳多玉，其阴多青雘。有兽焉，其状如狐而九尾，其音如婴儿。",
-        "再往东三百里是青丘山，山的南面多玉石，北面多青色的矿石。山里有一种野兽，样子像狐狸，却长着九条尾巴，叫声像婴儿。",
-        "在汉代的画像石上，九尾狐常和白兔、三足乌一起出现，被看作吉祥的象征。",
+        "fox", "Nine-Tailed Fox", "Southern Mountains",
+        "Three hundred li east lies Green Hill. A fox with nine tails calls like a child.",
+        "Jade lies on the southern slopes and blue ore to the north. In the hills you might hear a baby cry. It could be the fox.",
+        "In Han stone carvings, the fox joins the white rabbit and three-legged crow as a sign of good fortune.",
     )
     val kaiming = Creature(
-        "kaiming", "开明兽", "《山海经·海内西经》",
-        "昆仑南渊深三百仞。开明兽身大类虎而九首，皆人面，东向立昆仑上。",
-        "昆仑山南边的深渊有三百仞深。守在那里的开明兽，身子大得像老虎，有九个头，每个头都是人脸，面朝东方站在昆仑山上。",
-        "开明兽守着昆仑山的九道门，是神话里的守门神兽。（书里把它画成了可爱的样子。）",
+        "kaiming", "Kaiming", "West Within the Seas",
+        "South of Kunlun is a chasm three hundred fathoms deep. On the mountain stands Kaiming, tiger-bodied, nine human faces turned east.",
+        "The great guardian watches the deep gorge. Each of its nine heads has a human face.",
+        "Kaiming guards the nine gates of Kunlun. Mo gave this one a friendly smile.",
     )
     val jinwu = Creature(
-        "jinwu", "金乌", "《山海经·海外东经》《大荒东经》",
-        "汤谷上有扶桑，十日所浴……九日居下枝，一日居上枝。……一日方至，一日方出，皆载于乌。",
-        "汤谷上有一棵扶桑树，是十个太阳洗澡的地方。九个太阳住在下面的树枝上，一个住在最上面的树枝上。它们轮流出门：一个刚回来，另一个才出去，每个太阳都由一只乌鸟驮着。",
-        "后来人们把驮太阳的鸟叫作“金乌”，金乌也就成了太阳的代称。",
+        "jinwu", "Golden Crow", "Eastern Seas & Wilds",
+        "Ten suns bathe at the Fusang tree. Nine rest on lower branches, one above. As one returns another leaves, each borne by a crow.",
+        "At the Valley of Hot Springs the ten suns take turns. Each day one crow lifts its sun from the branches and flies across the sky.",
+        "The Golden Crow became another name for the sun.",
     )
     val zhulong = Creature(
-        "zhulong", "烛龙", "《山海经·海外北经》",
-        "钟山之神，名曰烛阴，视为昼，瞑为夜，吹为冬，呼为夏，不饮，不食，不息，息为风。……其为物，人面，蛇身，赤色，居钟山下。",
-        "钟山的山神名叫烛阴：他睁开眼睛就是白天，闭上眼睛就是黑夜；吹一口气是冬天，呼一口气是夏天。他不喝水、不吃东西、也不呼吸，一呼吸就起风。他长着人的脸、蛇的身子，全身通红，住在钟山下。",
-        "烛阴也叫烛龙，是神话里掌管昼夜和四季的神。",
+        "zhulong", "Torch Dragon", "North Beyond the Seas",
+        "When the god of Mount Zhong looks out, day comes. His closed eyes bring night. His breath brings winter and summer. His face is human, his body a scarlet serpent.",
+        "Zhuyin lives beneath the mountain. He eats and drinks nothing. Whenever he breathes, the wind rises.",
+        "Zhuyin, also called the Torch Dragon, rules day, night and the seasons.",
     )
     val dijiang = Creature(
-        "dijiang", "帝江", "《山海经·西山经》",
-        "有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。",
-        "天山上有一位神，样子像一个黄色的口袋，却红得像一团火；有六只脚、四只翅膀，浑浑沌沌，没有脸，却很懂唱歌跳舞，他就是帝江。",
-        "帝江常被看作“混沌”的化身。没有五官，却最会跳舞。",
+        "dijiang", "Dijiang", "Western Mountains",
+        "A spirit like a yellow sack glows red as fire. Six feet, four wings, no face. Yet Dijiang knows song and dance.",
+        "On the Heavenly Mountain lives a spirit with six feet and four wings. Though it has no eyes or ears, it knows every dance.",
+        "Dijiang often represents the chaos before the world took shape.",
     )
 
     /** What the narrator reads for each creature (narration/<id>.ogg), and for the last page. */
     val VOICE = mapOf(
-        "jingwei" to "精卫，出自《山海经·北山经》。传说炎帝的小女儿女娃在东海溺水，化作一只花头、白嘴、红脚的小鸟，叫声就像在喊自己的名字。她天天衔来西山的树枝和石子投进东海，想把大海填平。",
-        "fox" to "九尾狐，出自《山海经·南山经》。青丘山上有一种野兽，样子像狐狸，却长着九条尾巴，叫声像婴儿。后来在汉代的画像石上，它常和白兔、三足乌一起出现，成了吉祥的象征。",
-        "kaiming" to "开明兽，出自《山海经·海内西经》。它身子大得像老虎，有九个头，每个头都是人脸，面朝东方站在昆仑山上。传说昆仑有九道门，开明兽就是守门的神兽。",
-        "jinwu" to "金乌，说的是《山海经》里驮太阳的鸟。传说汤谷上有一棵扶桑树，是十个太阳洗澡的地方。太阳轮流出门，每天一个，都由乌鸟驮着。后来人们就用金乌来代称太阳。",
-        "zhulong" to "烛龙，也叫烛阴，出自《山海经·海外北经》。他人面蛇身，全身赤红。他睁眼就是白天，闭眼就是黑夜；吹一口气是冬天，呼一口气是夏天。他不吃不喝不休息，一呼吸就成了风。",
-        "dijiang" to "帝江，出自《山海经·西山经》。他住在天山，样子像一个黄色的口袋，却红得像一团火，有六只脚、四只翅膀，没有脸，却最懂唱歌跳舞。后人常把他看作混沌的化身。",
-        "ending" to "这本《山海图》读完了。《山海经》是中国最古老的奇书之一，记下了两千多年前人们想象中的山川、异兽和神灵。走散的异兽都回到了画里，下次翻开，它们还在等你。",
+        "jingwei" to "Jingwei was once the Flame Emperor’s youngest daughter. Lost in the Eastern Sea, she became a bird with a patterned head, white beak and red feet. Each day she carries twigs and stones from the western hills to fill the sea.",
+        "fox" to "A baby cries on Green Hill. Is it the Nine-Tailed Fox? Han artists carved this lucky creature beside white rabbits and three-legged crows.",
+        "kaiming" to "Kaiming faces east atop Kunlun. A tiger’s body carries nine human faces, one for each gate of the mountain.",
+        "jinwu" to "Ten suns bathe at the Fusang tree. Each day a crow takes one across the sky. People came to call the sun itself the Golden Crow.",
+        "zhulong" to "The scarlet Torch Dragon has a human face and a serpent’s body. Its eyes bring day and night. Its breath makes wind and brings winter and summer.",
+        "dijiang" to "Dijiang glows like fire on the Heavenly Mountain. With six feet and four wings, this faceless spirit of chaos loves to sing and dance.",
+        "ending" to "You’ve finished Mo’s atlas. Over two thousand years ago the Classic of Mountains and Seas gathered tales of strange lands, beasts and spirits. All your friends are home now. They’ll be waiting when you open the book again.",
     )
 
     /** The 帝江 page: the score, in the order the instruments must sound. */
     val SCORE = listOf("drum", "bell", "flute", "gong")
-    private val NOTE_NAMES = mapOf("drum" to "鼓", "bell" to "铃", "flute" to "笛", "gong" to "锣")
+    private val NOTE_NAMES = mapOf("drum" to "Drum", "bell" to "Bell", "flute" to "Flute", "gong" to "Gong")
 
     /** The 九尾狐 page: tails behind each hiding place. */
     val TAILS = mapOf("tree" to 2, "rock" to 1, "bush" to 2, "grass" to 2, "cloud" to 2)
@@ -73,87 +73,87 @@ object Pages {
 
     /** The 开明兽 page: where each wheel's three heads must face (0 north .. 3 west), as the star chart shows. */
     val HEADS = mapOf("heads1" to 1, "heads2" to 3, "heads3" to 2)
-    private val DIRS = listOf("北", "东", "南", "西")
+    private val DIRS = listOf("North", "East", "South", "West")
 
     /** The 金乌 page: the crow whose day it is (the calendar says 第七日). */
     const val TODAY = 6
 
     val all: List<Page> = listOf(
         Page(
-            "study", "序 · 书斋",
-            "小画师墨生的书斋。学会三种纸机关：拉出书帘，把灯盏转到第三格，掀开砚台盖。",
-            listOf(Tab("curtain", "书帘"), Wheel("lamp", "灯盏", 4), Flap("inkstone", "砚台盖")),
+            "study", "Prologue · The studio",
+            "Try Mo’s paper mechanisms. Pull the curtain, turn the lamp to 3 and lift the inkstone lid.",
+            listOf(Tab("curtain", "Curtain"), Wheel("lamp", "Lamp", 4), Flap("inkstone", "Inkstone lid")),
             check = { s ->
                 when {
-                    !s.open("curtain") -> "把书帘拉出来：捏住书页下边的红纸条，往自己这边拉。"
-                    s.step("lamp") != 2 -> "把灯盏转到第三格（现在第 ${s.step("lamp") + 1} 格）：捏住纸轮的边，往旁边拉。"
-                    !s.open("inkstone") -> "掀开砚台盖：捏一下就行。"
+                    !s.open("curtain") -> "Pinch the red tab below the page and pull it toward you."
+                    s.step("lamp") != 2 -> "Turn the lamp to 3. Now at ${s.step("lamp") + 1}. Pinch the rim and drag sideways."
+                    !s.open("inkstone") -> "Tap the inkstone lid."
                     else -> null
                 }
             },
-            say = { s, m -> if (m.id == "inkstone" && s.open("inkstone")) "砚台里藏着一枚红印章。每一页都藏着一枚，找齐有惊喜。" else null },
+            say = { s, m -> if (m.id == "inkstone" && s.open("inkstone")) "A red seal in the inkstone! Find one on every page for a surprise." else null },
             seal = "inkstone",
         ),
         Page(
-            "sea", "第一页 · 东海 · 精卫",
-            "一滴墨落下，书里的异兽都走散了。先帮精卫：转动潮水纸轮让海水退下，再拉纸条，让她把石子衔到礁石上。",
-            listOf(Wheel("tide", "潮水", 3), Tab("bird", "精卫"), Flap("rock", "海边岩石")),
+            "sea", "1 · Eastern Sea · Jingwei",
+            "An ink drop scattered the beasts. Lower the tide with the wheel. Pull the tab so Jingwei can carry a pebble to the reef.",
+            listOf(Wheel("tide", "Tide", 3), Tab("bird", "Jingwei"), Flap("rock", "Shore rock")),
             check = { s ->
                 when {
-                    s.step("tide") != 2 -> "潮水还太高，石子在水下：转动潮水纸轮，让海水退下（转到第三格）。"
-                    !s.open("bird") -> "拉动纸条，让精卫衔起石子飞到礁石上。"
+                    s.step("tide") != 2 -> "The pebble is underwater. Turn the tide wheel to 3."
+                    !s.open("bird") -> "Pull the tab to fly Jingwei to the reef with the pebble."
                     else -> null
                 }
             },
             allow = { s, m, to ->
-                if (m.id == "bird" && to > 0 && s.step("tide") != 2) "潮水太高，精卫衔不到石子：先让海水退下。" else null
+                if (m.id == "bird" && to > 0 && s.step("tide") != 2) "Lower the tide so Jingwei can reach the pebble." else null
             },
             creature = jingwei,
             seal = "rock",
         ),
         Page(
-            "fox", "第二页 · 青丘 · 九尾狐",
-            "九尾狐的九条尾巴躲起来了：藏在树后、石后、灌木后、草丛里和云里。把它们一条条找回来。",
-            listOf(Flap("tree", "松树"), Flap("rock", "山石"), Flap("bush", "灌木"), Tab("grass", "草丛"), Wheel("cloud", "祥云", 4), Flap("moss", "苔石")),
-            check = { s -> val n = tails(s); if (n < 9) "还差 ${9 - n} 条尾巴（找到 $n/9）。树、石、灌木都能掀开，草丛能拉开，祥云能转动。" else null },
+            "fox", "2 · Green Hill · The fox",
+            "Find nine missing tails among trees, rocks, bushes, grass and clouds.",
+            listOf(Flap("tree", "Pine"), Flap("rock", "Boulder"), Flap("bush", "Bush"), Tab("grass", "Grass"), Wheel("cloud", "Cloud", 4), Flap("moss", "Mossy rock")),
+            check = { s -> val n = tails(s); if (n < 9) "${9 - n} tails left (${n}/9). Lift the pine, rock and bush. Pull the grass and turn the cloud." else null },
             say = { s, m ->
                 when (m.id) {
-                    "moss" -> if (s.open("moss")) "苔石下面没有尾巴，倒有一枚红印章。" else null
-                    "cloud" -> if (s.step("cloud") == 2) "云转开了，后面有 2 条尾巴！（${tails(s)}/9）" else "云后面还空着，再转转。"
-                    else -> if (s[m.id] > 0.5) "找到 ${TAILS[m.id]} 条尾巴！（${tails(s)}/9）" else null
+                    "moss" -> if (s.open("moss")) "A red seal under the mossy rock!" else null
+                    "cloud" -> if (s.step("cloud") == 2) "Two tails behind the cloud! (${tails(s)}/9)" else "Keep turning the cloud."
+                    else -> if (s[m.id] > 0.5) "Found ${TAILS[m.id]}! (${tails(s)}/9)" else null
                 }
             },
             creature = fox,
             seal = "moss",
             hints = listOf(
-                { s: PageState -> s.open("tree") && s.open("rock") && s.open("bush") } to "先掀开松树、山石和灌木。",
-                { s: PageState -> s.open("grass") } to "草丛可以往外拉。",
-                { s: PageState -> s.step("cloud") == 2 } to "祥云要转到第三格才露出后面。",
+                { s: PageState -> s.open("tree") && s.open("rock") && s.open("bush") } to "Lift the pine, boulder and bush first.",
+                { s: PageState -> s.open("grass") } to "Pull the grass out.",
+                { s: PageState -> s.step("cloud") == 2 } to "Turn the cloud to 3.",
             ),
         ),
         Page(
-            "gate", "第三页 · 昆仑 · 开明兽",
-            "开明兽守着昆仑的宫门。它的九个头分成三组。宫门右边立着一张星图，上面有三个红箭头（上为北），从左到右对应三个纸轮。转动纸轮，让每组头朝箭头指的方向，宫门就开了。",
-            listOf(Wheel("heads1", "左边三个头", 4), Wheel("heads2", "中间三个头", 4), Wheel("heads3", "右边三个头", 4), Flap("stone", "石碑")),
+            "gate", "3 · Kunlun · Kaiming",
+            "Three groups of heads guard the gate. Match the wheels from left to right to the red arrows on the star chart. North is up.",
+            listOf(Wheel("heads1", "Left heads", 4), Wheel("heads2", "Middle heads", 4), Wheel("heads3", "Right heads", 4), Flap("stone", "Stone tablet")),
             check = { s ->
                 val wrong = HEADS.entries.firstOrNull { (k, v) -> s.step(k) != v }
                 if (wrong == null) null else {
                     val name = (s.page.mech(wrong.key) as Wheel).label
-                    "${name}要朝${DIRS[wrong.value]}（现在朝${DIRS[s.step(wrong.key)]}）。看星图上的箭头。"
+                    "${name} should face ${DIRS[wrong.value]}. Now facing ${DIRS[s.step(wrong.key)]}. Check the chart."
                 }
             },
             creature = kaiming,
             seal = "stone",
         ),
         Page(
-            "sun", "第四页 · 扶桑 · 金乌",
-            "扶桑树上住着十只金乌，每天只能一只驮着太阳出门。看日历：今天是第七日。转动纸轮选中第七只金乌，再拉纸条放它出门。",
-            listOf(Wheel("crow", "选金乌", 10), Tab("go", "出门"), Flap("hollow", "树洞")),
-            check = { s -> if (!s.open("go")) "转动纸轮选中第七只金乌（现在是第 ${s.step("crow") + 1} 只），再拉纸条放它出门。" else null },
+            "sun", "4 · Fusang · Golden Crow",
+            "Ten crows, one sun per day. The calendar says day seven. Turn the wheel to crow 7 and pull the tab to send it out.",
+            listOf(Wheel("crow", "Pick a crow", 10), Tab("go", "Fly"), Flap("hollow", "Tree hollow")),
+            check = { s -> if (!s.open("go")) "Select crow 7. Now at ${s.step("crow") + 1}. Pull the tab to fly." else null },
             allow = { s, m, to ->
                 when {
-                    m.id == "go" && to > 0 && s.step("crow") != TODAY -> "今天轮到第七只金乌，不是第 ${s.step("crow") + 1} 只。天上不能有两个太阳。"
-                    m.id == "crow" && s.open("go") -> "金乌已经出门了，今天就不换了。"
+                    m.id == "go" && to > 0 && s.step("crow") != TODAY -> "Today belongs to crow 7, not ${s.step("crow") + 1}. Only one sun at a time!"
+                    m.id == "crow" && s.open("go") -> "Today’s crow has already left."
                     else -> null
                 }
             },
@@ -161,38 +161,38 @@ object Pages {
             seal = "hollow",
         ),
         Page(
-            "dragon", "第五页 · 钟山 · 烛龙",
-            "烛龙睁眼是白天，闭眼是黑夜。小鹿白天回家，猫头鹰夜里回窝：拉纸条让烛龙睁眼或闭眼，在对的时候打开它们的家门。",
-            listOf(Tab("eyes", "烛龙的眼睛"), Flap("cave", "小鹿的山洞"), Flap("nest", "猫头鹰的窝"), Flap("boulder", "山脚的大石")),
+            "dragon", "5 · Mount Zhong · Torch Dragon",
+            "Pull the tab to open or close the dragon’s eyes. Let the deer home by day and the owl by night.",
+            listOf(Tab("eyes", "Dragon eyes"), Flap("cave", "Deer cave"), Flap("nest", "Owl nest"), Flap("boulder", "Foot of the mountain")),
             check = { s ->
                 when {
-                    !s.open("cave") -> "小鹿要在白天回家：让烛龙睁开眼睛，再打开山洞。"
-                    !s.open("nest") -> "猫头鹰要在夜里回窝：让烛龙闭上眼睛，再打开鸟窝。"
+                    !s.open("cave") -> "Open the dragon’s eyes for daylight, then open the cave."
+                    !s.open("nest") -> "Close the dragon’s eyes for night, then open the nest."
                     else -> null
                 }
             },
             allow = { s, m, to ->
                 when {
-                    m.id == "cave" && to > 0.5 && !s.open("eyes") -> "现在是黑夜，小鹿不敢出来：先让烛龙睁开眼睛。"
-                    m.id == "nest" && to > 0.5 && s.open("eyes") -> "现在是白天，猫头鹰还在睡觉：先让烛龙闭上眼睛。"
+                    m.id == "cave" && to > 0.5 && !s.open("eyes") -> "The deer fears the dark. Open the dragon’s eyes."
+                    m.id == "nest" && to > 0.5 && s.open("eyes") -> "The owl sleeps by day. Close the dragon’s eyes."
                     else -> null
                 }
             },
-            say = { s, m -> if (m.id == "eyes") (if (s.open("eyes")) "烛龙睁开了眼睛：天亮了。" else "烛龙闭上了眼睛：天黑了。") else null },
+            say = { s, m -> if (m.id == "eyes") (if (s.open("eyes")) "Eyes open. Dawn!" else "Eyes shut. Night falls.") else null },
             creature = zhulong,
             seal = "boulder",
         ),
         Page(
-            "song", "第六页 · 天山 · 帝江",
-            "帝江没有脸，却最爱跳舞。照着乐谱的顺序掀开乐器：鼓、铃、笛、锣，帝江就会跳起来。",
-            listOf(Flap("drum", "鼓"), Flap("bell", "铃"), Flap("flute", "笛"), Flap("gong", "锣"), Flap("mat", "舞毯一角")),
-            check = { s -> val n = SCORE.count { s.open(it) }; if (n < SCORE.size) "照乐谱奏下一个：${NOTE_NAMES[SCORE[n]]}（${n}/4）。" else null },
+            "song", "6 · Heavenly Mountain · Dijiang",
+            "Play for Dijiang. Lift the instruments in order. Drum, bell, flute, gong. Watch the dance!",
+            listOf(Flap("drum", "Drum"), Flap("bell", "Bell"), Flap("flute", "Flute"), Flap("gong", "Gong"), Flap("mat", "Rug corner")),
+            check = { s -> val n = SCORE.count { s.open(it) }; if (n < SCORE.size) "Play ${NOTE_NAMES[SCORE[n]]} next (${n}/4)." else null },
             allow = { s, m, to ->
                 if (m.id !in SCORE) null else {
                     val played = SCORE.count { s.open(it) }
                     when {
-                        to < 0.5 && s.open(m.id) -> "已经奏过了，接着奏下一个。"
-                        to > 0.5 && SCORE.indexOf(m.id) != played -> "节拍不对：乐谱上下一个是${NOTE_NAMES[SCORE[played]]}。"
+                        to < 0.5 && s.open(m.id) -> "Already played. Try the next one."
+                        to > 0.5 && SCORE.indexOf(m.id) != played -> "Check the score. Next comes ${NOTE_NAMES[SCORE[played]]}."
                         else -> null
                     }
                 }
@@ -201,8 +201,8 @@ object Pages {
             seal = "mat",
         ),
         Page(
-            "end", "尾页 · 山海图",
-            "所有异兽都回来了。看，它们从书里跳了出来！",
+            "end", "Finale · Mo’s atlas",
+            "Everyone’s back. Look, they’ve leapt off the page!",
             emptyList(),
             check = { null },
         ),
